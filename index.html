@@ -1113,5 +1113,33 @@
       });
     });
   </script>
+  <script>
+    // Quote form: send to Formspree in the background, count the Google Ads conversion, show thanks in place
+    (function () {
+      var f = document.getElementById('quoteForm');
+      if (!f) return;
+      var sending = false;
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (sending) return;
+        sending = true;
+        var b = f.querySelector('button[type="submit"]');
+        if (b) { b.disabled = true; b.textContent = 'Sending...'; }
+        fetch(f.action, { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
+          .then(function (res) {
+            if (!res.ok) throw new Error('Formspree ' + res.status);
+            if (typeof gtag === 'function') {
+              gtag('event', 'conversion', { 'send_to': 'AW-18304164081/R6XiCJvR0K0dEPHBjZhE' });
+            }
+            f.innerHTML = '<h3>Thanks, we got your request.</h3>' +
+              '<p>We will call you back quickly. Need us now? Call <a href="tel:+12534123256">253-412-3256</a>.</p>';
+          })
+          .catch(function () {
+            // Fall back to a normal submit so the lead is never lost
+            f.submit();
+          });
+      });
+    })();
+  </script>
 </body>
 </html>
