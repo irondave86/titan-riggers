@@ -26,6 +26,12 @@
 */
 window.TITAN_GALLERY = {
   photos: [
+    { src: "job-forklift-pulling-wrapped-machine.jpeg", caption: "Counterweight forklift pulling a shrink-wrapped machine out of a warehouse door during machinery moving" },
+    { src: "job-forklift-long-white-unit.jpeg", caption: "Forklift moving a long white industrial unit with a jib crane across a plant lot" },
+    { src: "job-forklift-jib-green-press.jpeg", caption: "Forklift with a jib hoisting a green press beside an orange gantry inside a warehouse during press moving" },
+    { src: "job-gantry-tipping-green-machine.jpeg", caption: "Orange gantry tipping a large green machine onto cribbing during a rigging job" },
+    { src: "job-press-gold-flywheel.jpeg", caption: "Forklift with a jib lifting a green press with a gold flywheel, with a gantry behind, during press moving" },
+    { src: "job-tarped-cnc-crew.jpeg", caption: "Forklift moving a tarped CNC machine outside a building while a Titan crew member guides it with a chain" },
     { src: "IMG_0018.jpeg", caption: "Flatbed trailer at an industrial building with a forklift and a wrapped machine ready to unload" },
     { src: "IMG_5959.jpeg", caption: "Forklift operator moving a wrapped industrial machine onto a flatbed trailer" },
     { src: "IMG_5963.jpeg", caption: "Forklift setting a wrapped machine tool onto timbers outside an industrial building" },
