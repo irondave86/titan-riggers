@@ -382,9 +382,10 @@ h3{margin:0 0 8px 0; font-size:18px;}
 .titan-track{display:flex; gap:16px; width:max-content; animation:titanScroll 65s linear infinite;}
 .titan-track a{display:block; flex-shrink:0; border-radius:10px;}
 .titan-track img{
-  width:300px;
-  height:220px;
+  width:270px;
+  height:360px;
   object-fit:cover;
+  object-position:center;
   border-radius:10px;
   display:block;
 }
@@ -620,3 +621,6 @@ footer a:hover{color:var(--brand);}
   font-size:14px;
   color:var(--muted);
 }
+
+/* Homepage gallery: "See full gallery" button under the photo strip */
+.gallery-more{margin-top:22px; text-align:center;}
