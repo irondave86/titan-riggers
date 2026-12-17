@@ -570,3 +570,53 @@ footer a:hover{color:var(--brand);}
   .titan-gallery{overflow-x:auto;}
   .btn:hover{transform:none;}
 }
+
+/* Services dropdown (top nav) */
+.nav-links .has-dropdown{position:relative;}
+.nav-links .caret{display:inline-block; font-size:11px; margin-left:2px; transition:transform .15s ease;}
+.nav-links .dropdown{
+  display:none;
+  position:absolute;
+  top:100%;
+  left:-14px;
+  min-width:230px;
+  margin:12px 0 0;
+  padding:8px;
+  list-style:none;
+  background:var(--panel);
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:12px;
+  box-shadow:var(--shadow);
+  z-index:60;
+}
+.nav-links .dropdown::before{
+  content:"";
+  position:absolute;
+  left:0; right:0; top:-14px; height:14px;
+}
+.nav-links .has-dropdown:hover .dropdown,
+.nav-links .has-dropdown:focus-within .dropdown,
+.nav-links .has-dropdown.is-open .dropdown{display:block;}
+.nav-links .has-dropdown.is-dismissed .dropdown{display:none;}
+.nav-links .has-dropdown:hover .caret,
+.nav-links .has-dropdown:focus-within .caret,
+.nav-links .has-dropdown.is-open .caret{transform:rotate(180deg);}
+.nav-links .has-dropdown.is-dismissed .caret{transform:none;}
+.nav-links .dropdown li{margin:0;}
+.nav-links .dropdown a{
+  display:block;
+  padding:10px 12px;
+  border-radius:8px;
+  white-space:nowrap;
+}
+.nav-links .dropdown a:hover,
+.nav-links .dropdown a:focus{background:rgba(245,182,74,.10);}
+
+/* Mobile menu: service pages indented under Services */
+.mobile a.mobile-sub{
+  margin-left:22px;
+  padding:10px 12px;
+  font-weight:700;
+  font-size:14px;
+  color:var(--muted);
+}
