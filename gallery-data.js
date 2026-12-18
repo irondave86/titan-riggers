@@ -56,6 +56,7 @@ window.TITAN_GALLERY = {
 
   videos: [
     // Add time-lapse or video lines here, for example:
+    { mp4: "timelapse-steel-rigging.mp4", poster: "timelapse-steel-rigging-poster.jpeg", caption: "Structural Steel Rigging Time-Lapse: Titan's crew handling and lowering heavy structural steel framing inside an industrial facility." },
     // { youtube: "https://youtu.be/VIDEO-ID", caption: "Time-lapse of a machine move" },
   ]
 };
