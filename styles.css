@@ -128,7 +128,7 @@ a:hover{color:var(--brand2);}
 .nav-links{
   display:flex;
   align-items:center;
-  gap:22px;
+  gap:16px;
   list-style:none;
   margin:0;
   padding:0;
@@ -140,6 +140,7 @@ a:hover{color:var(--brand2);}
   font-size:14px;
   opacity:.92;
 }
+.nav-links > li > a{white-space:nowrap;}
 .nav-links a:hover,
 .nav-links a[aria-current="page"]{opacity:1; color:var(--brand);}
 .nav-right{
