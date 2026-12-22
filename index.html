@@ -33,6 +33,12 @@
   <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    #services .card-wide { grid-column: 1 / -1; }
+    @media (min-width: 900px) {
+      #services .card-wide .list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 24px; }
+    }
+  </style>
   <script src="site.js" defer></script>
   <script type="application/ld+json">
 {
@@ -354,17 +360,6 @@
       <p class="sub">Rigging is not just moving heavy machinery. It is protecting assets, controlling risk, and getting production back online on schedule.</p>
       <div class="grid">
         <article class="card">
-          <h3>Rigging &amp; Setting</h3>
-          <p>Controlled lifts, skating, and precision placement in tight access environments.</p>
-          <ul class="list">
-            <li>Lift plans &amp; lift execution</li>
-            <li>Machine setting &amp; alignment support</li>
-            <li>Confined access moves</li>
-          </ul>
-          <div class="tag-row"><span class="tag">Safe execution</span><span class="tag">Tight access</span><span class="tag">Precision</span></div>
-          <a class="more" href="industrial-rigging.html">Industrial rigging and machine setting</a>
-        </article>
-        <article class="card">
           <h3>Machinery Moving</h3>
           <p>From single machines to production cells — planned, protected, and clean.</p>
           <ul class="list">
@@ -374,6 +369,17 @@
           </ul>
           <div class="tag-row"><span class="tag">Asset protection</span><span class="tag">Clean handling</span><span class="tag">Reliable crew</span></div>
           <a class="more" href="machinery-moving.html">Machinery moving services</a>
+        </article>
+        <article class="card">
+          <h3>Rigging &amp; Setting</h3>
+          <p>Controlled lifts, skating, and precision placement in tight access environments.</p>
+          <ul class="list">
+            <li>Lift plans &amp; lift execution</li>
+            <li>Machine setting &amp; alignment support</li>
+            <li>Confined access moves</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Safe execution</span><span class="tag">Tight access</span><span class="tag">Precision</span></div>
+          <a class="more" href="industrial-rigging.html">Industrial rigging and machine setting</a>
         </article>
         <article class="card">
           <h3>CNC &amp; Press Moving</h3>
@@ -398,6 +404,17 @@
           <a class="more" href="plant-relocation.html">Plant relocation services</a>
         </article>
         <article class="card">
+          <h3>Plant Shutdown Rigging</h3>
+          <p>Scheduled maintenance windows, weekend and holiday turnarounds, and fast tear-out and reset.</p>
+          <ul class="list">
+            <li>Scheduled outage &amp; turnaround moves</li>
+            <li>Pre-shutdown walkdowns &amp; lift plans</li>
+            <li>Presses, CNCs &amp; process equipment</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Turnarounds</span><span class="tag">Weekend work</span><span class="tag">On schedule</span></div>
+          <a class="more" href="plant-shutdown-rigging.html">Plant shutdown rigging</a>
+        </article>
+        <article class="card">
           <h3>Equipment Installation</h3>
           <p>Heavy equipment set at its final location, with placement and orientation confirmed.</p>
           <ul class="list">
@@ -407,6 +424,17 @@
           </ul>
           <div class="tag-row"><span class="tag">Final set</span><span class="tag">Layout</span><span class="tag">Confirmed placement</span></div>
           <a class="more" href="equipment-installation.html">Equipment installation</a>
+        </article>
+        <article class="card card-wide">
+          <h3>Aerospace &amp; High-Tech</h3>
+          <p>Precision machinery moving and industrial rigging for aerospace, space, defense, R&amp;D laboratories, and mission-critical data center facilities across Western and Eastern Washington.</p>
+          <ul class="list">
+            <li>R&amp;D lab &amp; test-bay equipment</li>
+            <li>Data center pods, generators &amp; chillers</li>
+            <li>Clean-floor &amp; NDA-ready crews</li>
+          </ul>
+          <div class="tag-row"><span class="tag">Aerospace &amp; defense</span><span class="tag">Data centers</span><span class="tag">Clean handling</span><span class="tag">NDA &amp; badged sites</span></div>
+          <a class="more" href="aerospace-machinery-moving.html">Aerospace &amp; high-tech machinery moving</a>
         </article>
       </div>
     </div>
