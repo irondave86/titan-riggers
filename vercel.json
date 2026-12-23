@@ -1,14 +1,25 @@
 {
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/",
       "has": [
         {
           "type": "host",
           "value": "titanriggersanderectors.com"
         }
       ],
-      "destination": "https://www.titanriggersanderectors.com/:path*",
+      "destination": "https://www.titanriggersanderectors.com/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [
+        {
+          "type": "host",
+          "value": "titanriggersanderectors.com"
+        }
+      ],
+      "destination": "https://www.titanriggersanderectors.com/:path+",
       "permanent": true
     }
   ],
