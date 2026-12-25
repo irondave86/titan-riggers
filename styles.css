@@ -625,3 +625,71 @@ footer a:hover{color:var(--brand);}
 
 /* Homepage gallery: "See full gallery" button under the photo strip */
 .gallery-more{margin-top:22px; text-align:center;}
+
+/* Business profiles: Google Business Profile, Facebook, Yelp (team panel + footer) */
+.profile-links{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:10px;
+}
+.profile-bar{
+  justify-content:center;
+  margin:26px auto 0;
+  max-width:900px;
+}
+.profile-bar-label{
+  font-size:15px;
+  font-weight:750;
+  color:var(--text);
+  margin-right:4px;
+}
+.profile-btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 16px;
+  border:1px solid rgba(245,182,74,.55);
+  border-radius:999px;
+  background:rgba(16,24,36,.85);
+  color:var(--text);
+  font-size:14px;
+  font-weight:750;
+  line-height:1.2;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .15s ease, border-color .15s ease, color .15s ease;
+}
+.profile-btn svg{
+  width:18px;
+  height:18px;
+  flex:0 0 18px;
+  color:var(--brand);
+}
+.profile-btn:hover{
+  background:rgba(245,182,74,.16);
+  border-color:var(--brand);
+  color:#fff;
+}
+.profile-btn:focus-visible{
+  outline:3px solid #f5b64a;
+  outline-offset:2px;
+}
+.footer-profiles{
+  margin:14px 0 4px;
+  gap:8px;
+}
+footer .footer-profiles .profile-btn{
+  padding:8px 13px;
+  font-size:13px;
+  color:var(--text);
+}
+footer .footer-profiles .profile-btn:hover{color:#fff;}
+@media (max-width:640px){
+  .profile-bar{flex-direction:column; gap:10px;}
+  .profile-bar-label{margin-right:0;}
+  .profile-btn{white-space:normal;}
+}
+@media (prefers-reduced-motion:reduce){
+  .profile-btn{transition:none;}
+}
