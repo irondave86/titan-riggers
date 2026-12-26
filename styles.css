@@ -693,3 +693,21 @@ footer .footer-profiles .profile-btn:hover{color:#fff;}
 @media (prefers-reduced-motion:reduce){
   .profile-btn{transition:none;}
 }
+
+/* Desktop top nav: brand-orange dividers between categories (drawn inside the existing 16px gap, so spacing is unchanged) */
+@media (min-width:1101px){
+  .nav-links > li + li{position:relative;}
+  .nav-links > li + li::before{
+    content:"";
+    position:absolute;
+    left:-8px;
+    top:50%;
+    width:2px;
+    height:14px;
+    transform:translate(-50%,-50%);
+    border-radius:1px;
+    background:var(--brand);
+    opacity:.85;
+    pointer-events:none;
+  }
+}
