@@ -711,3 +711,58 @@ footer .footer-profiles .profile-btn:hover{color:#fff;}
     pointer-events:none;
   }
 }
+
+/* Mobile-only sticky Call / Quote bar (bottom of screen on phones and small tablets) */
+.mobile-sticky-cta { display: none; }
+@media (max-width: 768px) {
+  .mobile-sticky-cta {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(10, 15, 20, .96);
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    box-shadow: 0 -8px 24px rgba(0, 0, 0, .35);
+  }
+  .mobile-sticky-cta a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 1.2;
+    text-align: center;
+    text-decoration: none;
+  }
+  .mobile-sticky-call {
+    background: linear-gradient(180deg, rgba(255, 103, 55, .98), rgba(226, 91, 49, .98));
+    border: 1px solid rgba(255, 103, 55, .35);
+    color: #151515;
+  }
+  .mobile-sticky-call:hover,
+  .mobile-sticky-call:focus { color: #151515; }
+  .mobile-sticky-quote {
+    background: var(--panel);
+    border: 1px solid rgba(255, 255, 255, .18);
+    color: var(--text);
+  }
+  .mobile-sticky-quote:hover,
+  .mobile-sticky-quote:focus { color: #fff; }
+  .mobile-sticky-cta a:focus-visible {
+    outline: 3px solid var(--brand);
+    outline-offset: 2px;
+  }
+  /* Gallery photo lightbox (z-index 200) must stay above the bar */
+  html.lb-open .mobile-sticky-cta { display: none; }
+  /* Keep footer links and copyright clear of the bar */
+  body { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
+  #quoteForm { scroll-margin-bottom: 84px; }
+}
