@@ -280,7 +280,7 @@ h1{
 }
 .hero-cta{display:flex; gap:12px; margin-top:22px; flex-wrap:wrap;}
 .hero-card{
-  border:1px solid rgba(255,255,255,.10);
+  border:1px solid var(--brand);
   background:linear-gradient(180deg, rgba(16,24,36,.78), rgba(16,24,36,.48));
   border-radius:var(--radius2);
   box-shadow:var(--shadow);
@@ -326,7 +326,7 @@ h3{margin:0 0 8px 0; font-size:18px;}
 .sub{margin:0 0 24px 0; color:var(--muted); line-height:1.65; max-width:70ch;}
 .grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:18px;}
 .card{
-  border:1px solid rgba(255,255,255,.10);
+  border:1px solid var(--brand);
   background:linear-gradient(180deg, rgba(16,24,36,.70), rgba(16,24,36,.42));
   border-radius:var(--radius);
   padding:18px;
@@ -352,7 +352,7 @@ h3{margin:0 0 8px 0; font-size:18px;}
   position:relative;
   padding:20px;
   border-radius:var(--radius);
-  border:1px solid rgba(255,255,255,.10);
+  border:1px solid var(--brand);
   background:linear-gradient(180deg, rgba(16,24,36,.62), rgba(16,24,36,.35));
   box-shadow:var(--shadow2);
   overflow:hidden;
@@ -397,7 +397,7 @@ h3{margin:0 0 8px 0; font-size:18px;}
 }
 
 details{
-  border:1px solid rgba(255,255,255,.10);
+  border:1px solid var(--brand);
   background:rgba(16,24,36,.38);
   border-radius:16px;
   padding:14px 16px;
@@ -409,7 +409,7 @@ summary::-webkit-details-marker{display:none;}
 details p{margin:10px 0 0 0; color:var(--muted); line-height:1.65; font-size:14px;}
 
 .quote-form{
-  border:1px solid rgba(255,255,255,.10);
+  border:1px solid var(--brand);
   background:linear-gradient(180deg, rgba(16,24,36,.72), rgba(16,24,36,.40));
   border-radius:var(--radius2);
   padding:22px;
@@ -479,7 +479,7 @@ details p{margin:10px 0 0 0; color:var(--muted); line-height:1.65; font-size:14p
 }
 .person{
   background:#fff;
-  border:2px solid var(--navy);
+  border:1px solid var(--brand);
   border-radius:10px;
   padding:25px 30px;
   width:min(380px, 100%);
